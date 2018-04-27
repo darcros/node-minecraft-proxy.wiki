@@ -10,7 +10,7 @@ More information about the `Server` class can be found [here](https://github.com
   The options for this class are explained in the [node-minecraft-protocol documentation](https://github.com/PrismarineJS/node-minecraft-protocol/tree/master/doc#mcserverversioncustompackets).
 
 - ### serverList
-  A serverList object. See `createProxy()` for more info.
+  A serverList object. See [`createProxy()`](https://github.com/7ixi0/node-minecraft-proxy/wiki/createProxy#serverlist) for more info.
 
 - ### proxyOptions
   - **autoConnect:** `bool` If the proxy should automatically forward player to the default server when they connect
